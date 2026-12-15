@@ -1,4 +1,10 @@
 
 aabb
 ccdd
+<<<<<<< HEAD
 eeff
+=======
+eeff
+gghh
+123456789
+>>>>>>> parent of 0332339 (Revert "numeric linee")
